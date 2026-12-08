@@ -8,7 +8,7 @@ TimeSafe is a Hustle Castle auto-farming bot for PC: Dark Cathedral speedrun, ar
 
 > This repository is a public description of the product. It contains no bot source code. The launcher is downloaded only from the [download page](https://timesafe.pro/en/download) of the official website.
 
-![Dark Cathedral in Hustle Castle — a frame from the speedrun video on timesafe.pro](media/dark-cathedral.jpg)
+[![TimeSafe plays the Dark Cathedral speedrun in Hustle Castle: map, squad, blessing choice — 5 seconds from the video on timesafe.pro](media/dark-cathedral-speedrun.gif)](https://timesafe.pro/en)
 
 ## What it is
 

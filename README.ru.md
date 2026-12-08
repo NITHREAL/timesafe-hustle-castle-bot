@@ -8,7 +8,7 @@ TimeSafe — бот для автофарма в Hustle Castle на ПК: спи
 
 > Этот репозиторий — открытое описание продукта, кода бота в нём нет. Лаунчер скачивается только со [страницы загрузки](https://timesafe.pro/download) официального сайта.
 
-![Тёмный Собор в Hustle Castle — кадр из ролика спидрана на timesafe.pro](media/dark-cathedral.jpg)
+[![TimeSafe проходит спидран Тёмного Собора в Hustle Castle: карта, отряд, выбор благословения — 5 секунд из ролика на timesafe.pro](media/dark-cathedral-speedrun.gif)](https://timesafe.pro)
 
 ## Что это
 
